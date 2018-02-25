@@ -16,4 +16,8 @@ Generating StatusItem Schema and create database table
 
 ```mix ecto.migrate```
 
+Start the Phoenix server in develop mode:
+
+```mix phx.server```
+
 
